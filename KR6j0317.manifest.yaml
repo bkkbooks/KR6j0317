@@ -1,0 +1,53 @@
+canonical_identifier: bkk:krp/KR6j0317/v1
+canonical_location: https://kanripo.org/bkk/KR6j0317/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 聖救度佛母二十一種禮讚經
+  identifiers:
+    alt_id:
+    - T20n1108A
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1108A.xml
+    old_id: T20n1108A
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0317_000.yaml, hash: 'sha256:c67defbe02de76f3d9a1a6a3ed268e847136022377bf196c1d266f98e8be0a3b'}
+  - {seq: 1, filename: KR6j0317_001.yaml, hash: 'sha256:e31c4d090d8d54ec24450d9948c20728ea42a0d23fb1b6761035da9570453df3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0317_000.markers.yaml, hash: 'sha256:209321365ea93e82afd9d775b9596f1ecb784e559d54897ddeddbc7358b07d3d'}
+  - {seq: 1, role: markers, filename: assets/KR6j0317_001.markers.yaml, hash: 'sha256:ccb2b4fa304e66029450164c6755e0cae4795392e39c9531285261253c92876c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6j0317_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 御製救度佛母讚
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0317_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 867
+  label: 聖救度佛母二十一種禮讚經
+  type: juan
+  level: 1
+hash: sha256:17cdf3d4b1d7dda204f57d72d426338a4c926c80855d67ffaed2420d8de32866
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
