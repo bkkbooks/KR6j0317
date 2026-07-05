@@ -21,11 +21,11 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6j0317_000.yaml, hash: 'sha256:c67defbe02de76f3d9a1a6a3ed268e847136022377bf196c1d266f98e8be0a3b'}
-  - {seq: 1, filename: KR6j0317_001.yaml, hash: 'sha256:e31c4d090d8d54ec24450d9948c20728ea42a0d23fb1b6761035da9570453df3'}
+  - {seq: 0, filename: KR6j0317_000.yaml, hash: 'sha256:e27a7b4b3cdbbc11730cf7c7357f74394e4f609c60271708992ab0714f4270a8'}
+  - {seq: 1, filename: KR6j0317_001.yaml, hash: 'sha256:bf66fff4e65672cff48f088fc28edf60a793843005ee9ca46db0136159c6f055'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0317_000.markers.yaml, hash: 'sha256:209321365ea93e82afd9d775b9596f1ecb784e559d54897ddeddbc7358b07d3d'}
-  - {seq: 1, role: markers, filename: assets/KR6j0317_001.markers.yaml, hash: 'sha256:ccb2b4fa304e66029450164c6755e0cae4795392e39c9531285261253c92876c'}
+  - {seq: 0, role: markers, filename: assets/KR6j0317_000.markers.yaml, hash: 'sha256:5b63d5eec9890977b79da2554c76d0441cb072de0eaba2f12fd197be6b845aa0'}
+  - {seq: 1, role: markers, filename: assets/KR6j0317_001.markers.yaml, hash: 'sha256:95ac4e0ad156279038e9d6210b5e02c7d336906caaa1afc712152ff73a40b8d9'}
 table_of_contents:
 - ref:
     seq: 0
@@ -47,7 +47,4 @@ table_of_contents:
   label: 聖救度佛母二十一種禮讚經
   type: juan
   level: 1
-hash: sha256:17cdf3d4b1d7dda204f57d72d426338a4c926c80855d67ffaed2420d8de32866
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:7b38a2ed9f4889c07f104d53167f846e970a81ff07520867263c46a9be2fcbdd
