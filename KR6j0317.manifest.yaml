@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0317/v1
 canonical_location: https://kanripo.org/bkk/KR6j0317/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 聖救度佛母二十一種禮讚經
   identifiers:
@@ -21,11 +21,11 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6j0317_000.yaml, hash: 'sha256:e27a7b4b3cdbbc11730cf7c7357f74394e4f609c60271708992ab0714f4270a8'}
-  - {seq: 1, filename: KR6j0317_001.yaml, hash: 'sha256:bf66fff4e65672cff48f088fc28edf60a793843005ee9ca46db0136159c6f055'}
+  - {seq: 0, filename: KR6j0317_000.yaml, hash: 'sha256:c67defbe02de76f3d9a1a6a3ed268e847136022377bf196c1d266f98e8be0a3b'}
+  - {seq: 1, filename: KR6j0317_001.yaml, hash: 'sha256:e31c4d090d8d54ec24450d9948c20728ea42a0d23fb1b6761035da9570453df3'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0317_000.markers.yaml, hash: 'sha256:5b63d5eec9890977b79da2554c76d0441cb072de0eaba2f12fd197be6b845aa0'}
-  - {seq: 1, role: markers, filename: assets/KR6j0317_001.markers.yaml, hash: 'sha256:95ac4e0ad156279038e9d6210b5e02c7d336906caaa1afc712152ff73a40b8d9'}
+  - {seq: 0, role: markers, filename: assets/KR6j0317_000.markers.yaml, hash: 'sha256:9bde5b8faae5356480f0941b511a7c53c05727cdb77b7a5cd05fedb1a14cd801'}
+  - {seq: 1, role: markers, filename: assets/KR6j0317_001.markers.yaml, hash: 'sha256:0f46d1ef36ccc1ec84e0cc4c507fb194604a39c467550ec9b0418bff5461edb1'}
 table_of_contents:
 - ref:
     seq: 0
@@ -47,4 +47,7 @@ table_of_contents:
   label: 聖救度佛母二十一種禮讚經
   type: juan
   level: 1
-hash: sha256:7b38a2ed9f4889c07f104d53167f846e970a81ff07520867263c46a9be2fcbdd
+hash: sha256:ca7c526b219eeea6e02514e6b45eddead182ec4b862a9841278feb377a77e8c8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
