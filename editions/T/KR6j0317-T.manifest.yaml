@@ -19,17 +19,17 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6j0317_000-T.yaml, hash: 'sha256:e27a7b4b3cdbbc11730cf7c7357f74394e4f609c60271708992ab0714f4270a8'}
+  - {seq: 0, filename: KR6j0317_000-T.yaml, hash: 'sha256:43f34867e472cc1ebd228589adb1e94892911c03554a41a7560a02da158303d4'}
   - {seq: 1, filename: KR6j0317_001-T.yaml, hash: 'sha256:bf66fff4e65672cff48f088fc28edf60a793843005ee9ca46db0136159c6f055'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6j0317_000-T.markers.yaml, hash: 'sha256:96aeee18f3476dfa6df67a4d10eec02cb383b6b318d1b0add61136972ad6f7fc'}
+  - {seq: 0, role: markers, filename: assets/KR6j0317_000-T.markers.yaml, hash: 'sha256:96b97a8be268088148f67d4156f742f2b6614ceacca20d3b792d69bd1241767e'}
   - {seq: 1, role: markers, filename: assets/KR6j0317_001-T.markers.yaml, hash: 'sha256:7092f734c5c77defb059e7f3846536d707b65b4bf821a8c2abb7c656585fcf17'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6j0317_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 御製救度佛母讚
@@ -45,4 +45,4 @@ table_of_contents:
   label: 聖救度佛母二十一種禮讚經
   type: juan
   level: 1
-hash: sha256:7e435c09090d9b7609361c5554b90ef8e0cc7c6409a3e9cf880b0a22187607de
+hash: sha256:4e31bd60a901f168d01e2e54532d502676d54a60c52985aa1fd86e7c1d61dfde
